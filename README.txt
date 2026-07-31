@@ -1,1 +1,0 @@
-Open index.html in Chrome to view the website. Upload index.html and resume.pdf to GitHub Pages to publish it online.
