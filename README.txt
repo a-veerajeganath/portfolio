@@ -1,0 +1,1 @@
+Open index.html in Chrome. For GitHub Pages upload index.html, profile.jpg and resume.pdf to your portfolio repository.
